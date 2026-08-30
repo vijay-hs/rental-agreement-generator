@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <cache-path name="agreement_cache" path="generated_agreements/" />
+    <external-cache-path name="agreement_ext_cache" path="generated_agreements/" />
+    <files-path name="agreement_files" path="generated_agreements/" />
+</paths>
